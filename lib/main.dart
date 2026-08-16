@@ -188,6 +188,9 @@ class Home extends StatelessWidget {
                   Text('Hello World'),
                   Text('Hello World'),
                   Text('Hello World'),
+                  Text('Hello World'),
+                  Text('Hello World'),
+                  Text('Hello World'),
 
                   Row(
                     children: [
