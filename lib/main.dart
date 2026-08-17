@@ -1,220 +1,225 @@
+import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 
 void main() {
   runApp(const MyApp());
 }
-// class MyApp extends StatelessWidget {
-//   const MyApp({super.key});
-//
-//   @override
-//   Widget build(BuildContext context) {
-//     return MaterialApp(
-//       debugShowCheckedModeBanner: false,
-//
-//       home: SafeArea(
-//         child: Scaffold(
-//
-//           appBar: AppBar(
-//             title: Text('My App'),
-//             backgroundColor: Colors.amberAccent,
-//           ),
-//
-//           body: Center(
-//             child: Text('Hello World edsdsdj kddkd chdc kdckd bkjdc kjd cbkjdc kjd  s dcbjkd cbk',
-//               textAlign:TextAlign.justify,
-//               maxLines: 2,
-//               style: TextStyle(
-//                   fontSize:24,
-//                   color: Colors.blue,
-//                   overflow: TextOverflow.ellipsis,
-//                   fontWeight:FontWeight.w700),),
-//           ),
-//
-//
-//
-//         ),
-//       ),
-//
-//
-//     );
-//   }
-// }
 
-class MyApp extends StatelessWidget {
+class MyApp extends StatefulWidget {
   const MyApp({super.key});
 
   @override
+  State<MyApp> createState() => _MyAppState();
+}
+
+class _MyAppState extends State<MyApp> {
+  @override
   Widget build(BuildContext context) {
-    return MaterialApp(
-      debugShowCheckedModeBanner: false,
-      home: Home(),
+    return SafeArea(
+      child: MaterialApp( home: Home()),
     );
   }
 }
 
-class Home extends StatelessWidget {
+class Home extends StatefulWidget {
   const Home({super.key});
 
   @override
+  State<Home> createState() => _HomeState();
+}
+
+class _HomeState extends State<Home> {
+  List<String> friendList = [
+    'Mehedi',
+    'Zobayed',
+    'Anisur Rahman',
+    'Saif Uddin',
+    'Akter Hosssain',
+    'Mehedi',
+    'Zobayed',
+    'Anisur Rahman',
+    'Saif Uddin',
+    'Akter Hosssain',
+  ];
+
+  @override
   Widget build(BuildContext context) {
-    return SafeArea(
-      child: Scaffold(
-        appBar: AppBar(
-          title: Text('Home'),
-          backgroundColor: Colors.deepPurpleAccent,
-        ),
+    return Scaffold(
+      appBar: AppBar(backgroundColor: Colors.amberAccent, title: Text('Home')),
 
-//         body: Center(
-//           //child: Text('Home', style:TextStyle(fontSize: 30, fontWeight:FontWeight.w700,),),
-//           // child: Icon(Icons.back_hand_rounded, size: 100, color: Colors.red,),
-//           //child: Image.network('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5LI0vRW0V9KmZumiC6PbXcVQk7uSL_gmK-zzaSND5YQ&s=10', width: 300, height: 300, fit:BoxFit.fill,),
-//           //child:Image.asset('assets/images/img.png', width: 300, height: 300, fit: BoxFit.fill,),
-//           //child: ElevatedButton(onPressed:(){print('Button Pressed');}, child: Text('Button')),
-//           //child: IconButton(onPressed: (){print('add a object');}, icon: Icon(Icons.add_box_rounded, color: Colors.red,)),
-//           //child: TextButton(onPressed: (){print('Text Button Pressed');}, child: Text('Text Button',)),
-//
-// // convert any text or image to a clickable object or button with GestureDetector
-// //           child:GestureDetector(
-// //             onTap: (){
-// //               print('Single Tap');
-// //             },
-// //             onDoubleTap: (){
-// //               print('double Tap');
-// //             },
-// //            //child:  Text('Go to Next Page', style: TextStyle(fontSize: 24, color: Colors.red),),
-// //             child: Image.asset('assets/images/img.png', width: 200, height: 200,),
-// //           )
-//               child: InkWell(
-//                 onTap: (){
-//                   print('Single Tap');
-//                 },
-//                 onDoubleTap: (){
-//                   print('Double Tap');
-//                 },
-//                 //child: Image.asset('assets/images/img.png', height: 200, width: 200,),
-//                 child: Text('Inkwell Text', style: TextStyle(fontSize: 30, color: Colors.green, fontWeight: FontWeight.w700),),
-//
-//               ),
-//
-//
-//         ),
-
-      // body: SingleChildScrollView(
-      //   child: Column(
-      //     //mainAxisAlignment: MainAxisAlignment.spaceAround,
-      //     crossAxisAlignment: CrossAxisAlignment.start,
+      // body: ListView(
+      //   //scrollDirection: Axis.horizontal,
+      //   children: [
+      //     SizedBox(
+      //       height: 100,
+      //       width: 100,
       //
-      //     children: [
-      //       Text('Hello world'),
-      //       Text('Hello world'),
-      //       Text('Hello world'),
-      //       Text('Hello world'),
-      //       Text('Hello world'),
-      //       Text('Hello world'),
-      //       Text('Hello world'),
-      //       Text('Hello world'),
-      //       Text('Hello world'),
-      //       Text('Hello world'),
-      //       Text('Hello world'),
-      //       Text('Hello world'),
-      //       Text('Hello world'),
-      //       Text('Hello world'),
-      //       Text('Hello world'),
-      //       Text('Hello world'),
+      //       child: Center(
+      //         child: Text('size Box'),
+      //       )
       //
-      //       ElevatedButton(onPressed: (){}, child: Text('Press Me ')),
+      //     ),
       //
-      //       IconButton(onPressed: (){}, icon:Icon(Icons.adb_rounded, size: 50,) ),
+      //     SizedBox(
+      //         height: 100,
+      //         width: 100,
       //
-      //       Text('Hello world'),
-      //       Text('Hello world'),
-      //       Text('Hello world'),
-      //       Text('Hello world'),
-      //       Text('Hello world'),
-      //       Text('Hello world'),
-      //       Text('Hello world'),
-      //       Text('Hello world'),
-      //       Text('Hello world'),
-      //       Text('Hello world'),
-      //       Text('Hello world'),
-      //       Text('Hello world'),
-      //       Text('Hello world'),
-      //       Text('Hello world'),
-      //       Text('Hello world'),
-      //       Text('Hello world'),
-      //       Text('Hello world'),
-      //       Text('Hello world'),
+      //         child: Center(
+      //           child: Text('size Box'),
+      //         )
       //
+      //     ),
       //
-      //     ],
+      //     SizedBox(
+      //         height: 100,
+      //         width: 100,
       //
-      //   ),
+      //         child: Center(
+      //           child: Text('size Box'),
+      //         )
+      //
+      //     ),
+      //     SizedBox(
+      //         height: 100,
+      //         width: 100,
+      //
+      //         child: Center(
+      //           child: Text('size Box'),
+      //         )
+      //
+      //     ),
+      //
+      //     SizedBox(
+      //         height: 100,
+      //         width: 100,
+      //
+      //         child: Center(
+      //           child: Text('size Box'),
+      //         )
+      //
+      //     ),
+      //     SizedBox(
+      //         height: 100,
+      //         width: 100,
+      //
+      //         child: Center(
+      //           child: Text('size Box'),
+      //         )
+      //
+      //     ),
+      //
+      //     SizedBox(
+      //         height: 100,
+      //         width: 100,
+      //
+      //         child: Center(
+      //           child: Text('size Box'),
+      //         )
+      //
+      //     ),
+      //
+      //     SizedBox(
+      //         height: 100,
+      //         width: 100,
+      //
+      //         child: Center(
+      //           child: Text('size Box'),
+      //         )
+      //
+      //     ),
+      //
+      //   ],
       // ),
 
-        body: SingleChildScrollView(
-          scrollDirection: Axis.horizontal,
+      // body: ListView.builder(
+      //     itemCount: 500,
+      //     itemBuilder: (context, index){
+      //       return SizedBox(
+      //         height: 100,
+      //         width: 100,
+      //         child: Center(child: Text(index.toString())),
+      //       );
+      //     }
+      // ),
 
-          child: Row(
+      // body: ListView.builder(
+      //     itemCount: friendList.length,
+      //     itemBuilder: (context, index) {
+      //       return SizedBox(
+      //           height: 100,
+      //           width: 100,
+      //           child: Center(
+      //             child: Text(friendList[index]))
+      //       );
+      //     }
+      //     ),
+      // body: GridView.builder(
+      //   gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+      //     crossAxisCount: 3,
+      //     mainAxisSpacing: 8,
+      //     crossAxisSpacing: 8,
+      //     childAspectRatio: 1,
+      //   ),
+      //   itemCount: friendList.length,
+      //   itemBuilder: (context, index) {
+      //     return Column(
+      //       children: [Text(index.toString()), Text(friendList[index])],
+      //     );
+      //   },
+      // ),
 
-            children: [
-              Column(
-               children: [
-                 Text('Hello World'),
-                 Text('Hello World'),
-                 Text('Hello World'),
-                 Text('Hello World'),
-                 Text('Hello World'),
-               ],
-              ),
-              Column(
-                children: [
-                  Text('Hello World'),
-                  Text('Hello World'),
-                  Text('Hello World'),
-                  Text('Hello World'),
-                  Text('Hello World'),
-                  Text('Hello World'),
-                  Text('Hello World'),
-                  Text('Hello World'),
-                  Text('Hello World'),
-                  Text('Hello World'),
-                ],
+      // body: ListView.separated(
+      //   itemCount: friendList.length,
+      //   itemBuilder: (context, index){
+      //     return Center(child: Text(friendList[index]));
+      //   },
+      //   separatorBuilder: (context, index){
+      //     return Divider(
+      //       height: 8,
+      //      color: Colors.green,
+      //      thickness: 2,
+      //       endIndent: 10,
+      //       indent: 10,
+      //       //radius: BorderRadius.circular(30),
+      //     );
+      //    // return Text('This is index ${index}');
+      //   },
+      //
+      // ),
 
-              ),
-              Column(
-                children: [
-                  Text('Hello World'),
-                  Text('Hello World'),
-                  Text('Hello World'),
-                  Text('Hello World'),
-                  Text('Hello World'),
-                  Text('Hello World'),
-                  Text('Hello World'),
-                  Text('Hello World'),
+       body: ListView.separated(
+        itemCount: friendList.length,
+        itemBuilder: (context, index){
+          return ListTile(
+            title: Text(friendList[index], style: TextStyle(color: Colors.blueGrey, fontWeight: FontWeight.bold, fontSize: 20),),
+            subtitle: Text('Collage Friend', style: TextStyle(fontWeight: FontWeight.bold),),
+            leading: Text((index+1).toString(), style: TextStyle(fontWeight:FontWeight.bold, fontSize: 18, color: Colors.blueGrey),),
+            trailing: Icon(Icons.device_hub, color: Colors.blueGrey,),
+            tileColor: Colors.white70,
+            splashColor: Colors.amberAccent,
 
-                  Row(
-                    children: [
-                      Text('Hello World'),
-                      Text('Hello World'),
-                      Text('Hello World'),
-                      Text('Hello World'),
-                      Text('Hello World'),
-                      Text('Hello World'),
-                      Text('Hello World'),
-                    ],
-                  )
-                ],
+            onTap: (){
+              print('Presed on index $index');
+            },
 
-              )
-            ],
-          ),
-        ),
+            onLongPress: (){
+              print('Long Press on index $index');
+            },
 
 
 
+
+          );
+        },
+        separatorBuilder: (context, index){
+          return Divider(
+            height: 10,
+            thickness:2,
+            color: Colors.grey,
+          );
+        },
 
       ),
     );
   }
 }
-
