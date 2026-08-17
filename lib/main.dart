@@ -72,7 +72,7 @@ class _HomeState extends State<Home> {
               controller: _passwordTEcontroller,
               obscureText: true,
               decoration: InputDecoration(
-                prefixIcon: Icon(Icons.password),
+                prefixIcon: Icon(Icons.password_sharp),
                 suffixIcon: TextButton(
                   onPressed: () {},
                   child: Icon(Icons.remove_red_eye),
